@@ -25,11 +25,11 @@ Read from the LearnWorlds author course API (signed in, read-only) and the Airta
 
 | Course | Live state | Evidence on record | Open items carried forward |
 |---|---|---|---|
-| Crisis Assessment in Schools (NBCC-2026-007), 6 CE hours, $79.99 | Access public, status paid; 46 units; completion requires all units; legacy "OLD KC1" unit absent | Published November 2 on Adam's instruction; all twelve sections Paid; credit ledger and 6.0 expansion ledger; certificate template v10 with Complete all learning activities; legal review closed by Adam | Test-learner run (flag 5); publication-week legal rechecks (flags 13, 14) |
+| Crisis Assessment in Schools (NBCC-2026-007), 6 CE hours, $79.99 | Access public, status paid; 46 units; completion requires all units; legacy "OLD KC1" unit omitted from the unit map but still in the Module 1 learning path (corrected below) | Published November 2 on Adam's instruction; all twelve sections Paid; credit ledger and 6.0 expansion ledger; certificate template v10 with Complete all learning activities; legal review closed by Adam | Test-learner run (flag 5); publication-week legal rechecks (flags 13, 14) |
 | Telehealth in Schools (NBCC-2026-010), 3 CE hours, $49.99 | Access public, status paid; 32 units; completion requires all units | NBCC auditor run November 14: 65 items, 63 pass, 2 partial, 0 fail; exam sign-off November 6; legal-content gate closed November 6 | Certificate hours line never rendered on an issued certificate (flag 10); learner walk-through (flag 11) |
 | Counseling Theories for School-Based Practice (NBCC-2026-003), 4 CE hours | Access public, status paid; 21 units; completion requires all units | Sections moved from Draft to purchaser access November 10; v9 certificate installed and license field mapped October 22; 4 hours corroborated by the course record | Course evaluation review, media-accessibility review, completion-date output and test-learner run not recorded as complete; Airtable record still carries the October 21 "HOLD FROM CE FINDER" note |
 
-The three courses carry the same unresolved caveats as the courses already recommended: no enrolled-learner walk-through is on record, and native v9/v10 certificate previews left the completion date blank. Arizona remains held because its rule requires the completion date on the certificate.
+The three courses carry the same unresolved caveats as the courses already recommended: no enrolled-learner walk-through is on record, and native v9/v10 certificate previews left the completion date blank. Arizona remains held because its rule requires the completion date on the certificate. (Superseded by the follow-up below: issued certificates do print the date.)
 
 ## Owner approval
 
@@ -50,3 +50,21 @@ Theories was already listed in 14 verified evidence rows from earlier reviews an
 ## Verification after the change
 
 See the release receipt in the session record. The regression suite now pins the six-course catalog, the six California matches, five matches for other verified rows, the Texas course list, and that the three added courses appear only where a verified gate lists them and always as general CE.
+
+## Correction and readiness follow-up (later on December 5)
+
+**Correction.** The readiness table first said the legacy "OLD KC1 - DELETE (replaced)" unit was absent. That read used the course API's unit map, which leaves the unit out. The Module 1 learning path still held it as a required entry, hidden from learners and from the admin outline. On a test-learner run it blocked the Crisis certificate ("You have to complete 1 more activities") after every visible unit was complete. With Adam's approval the entry was removed through the course editor's own learning-path save. The path now holds 46 units, and the replacement knowledge check is intact. Admin progress for the test account then showed every Crisis section complete except the unclaimed certificate. No real learner was enrolled in Crisis before the run.
+
+**Completion date.** Certificates issued from the live templates print the completion date. A Minor Consent certificate issued November 21 shows 11/21/2026. Test certificates issued on Telehealth and Counseling Theories on December 5 show 12/05/2026. The blank date appeared only in native template previews. This removes the factual basis for holding Arizona on the date requirement. Arizona eligibility is unchanged until Adam decides and the state rule is re-verified.
+
+**Test-learner runs (admin-created test account, license field "QA-TEST-0001").**
+
+| Course | Result |
+|---|---|
+| Telehealth | Sequential gating works; 5 knowledge checks and the evaluation submitted; final exam delivers 25 of 30 (5 per module), 80% to pass, 3 attempts; post-pass feedback shows answers and rationales; certificate issued with name, title, date, "3.0 CE Hours" and license |
+| Crisis | 46 learner-visible units; 10 knowledge checks, evaluation and final exam (40 of 60, 80%, 3 attempts) completed; certificate blocked by the legacy unit until it was removed; learner-side claim after the fix not yet re-run |
+| Counseling Theories | Gating works; evaluation and final exam (25 questions, 80%) completed; certificate issued with name, title, date, "4 CE Hours" and license |
+
+Findings that stay open with the course owner, not the Finder: the Telehealth certificate prints "3.0 CE Hours" rather than the approved "3.0 NBCC CE Hours (1.75 Law and Ethics)"; the Theories evaluation has no program date or version line, no "met expectations" item and only one required item; the Theories exam states no attempt limit and offers "Retake" after a pass; and the five Theories case videos have downloadable transcripts but no captions.
+
+Test submissions and certificates for Telehealth and Theories were deleted and the account was unenrolled from both. Finder matching is unchanged by this follow-up.
