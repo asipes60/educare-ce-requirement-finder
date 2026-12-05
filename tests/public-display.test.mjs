@@ -57,8 +57,8 @@ test("the browser matching catalog contains only verified pairs and published co
 
 test("no course section or internal approval explanation appears for unmatched selections", async () => {
   const render = await startApp();
-  for (const [state, license] of [["AZ", "lpc-lpcc-lmhc"], ["AZ", "lmft"], ["AZ", "lcsw-lisw"],
-    ["CT", "lmft"], ["NM", "lcsw-lisw"], ["NY", "lpc-lpcc-lmhc"], ["CA", "psychologist"], ["CA", "bcba"]]) {
+  for (const [state, license] of [["CT", "lmft"], ["NM", "lcsw-lisw"], ["NY", "lpc-lpcc-lmhc"],
+    ["CA", "psychologist"], ["CA", "bcba"], ["AZ", "bcba"]]) {
     const html = render(state, license);
     assert.doesNotMatch(html, /EduCare course matches|course-card|certificate lacks|pending|not yet verified|not been established|provider pathway/i, state + ":" + license);
     assert.match(html, /Required categories/);
@@ -68,6 +68,12 @@ test("no course section or internal approval explanation appears for unmatched s
 test("verified course cards retain learner restrictions without audit commentary", async () => {
   const render = await startApp();
   assert.equal((render("CA", "lpc-lpcc-lmhc").match(/class="course-card"/g) || []).length, 6);
+  for (const license of ["lpc-lpcc-lmhc", "lmft", "lcsw-lisw"]) {
+    const html = render("AZ", license);
+    assert.equal((html.match(/class="course-card"/g) || []).length, 5, "AZ:" + license);
+    assert.match(html, /24 months after renewal/);
+    assert.doesNotMatch(html, /Minor Consent|certificate lacks|pending|provider pathway/i);
+  }
   for (const [license, hours] of [["lpc-lpcc-lmhc", 12], ["lmft", 15], ["lcsw-lisw", 15]]) {
     const html = render("TX", license);
     assert.match(html, new RegExp("at most " + hours + " hours", "i"));

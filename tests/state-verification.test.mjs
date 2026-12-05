@@ -29,8 +29,11 @@ test('Arizona requirements distinguish current reporting choice and future techn
   assert.match(summary,/CE Broker is optional/i);
   assert.match(summary,/January 1, 2027/);
   assert.equal(result.lastReviewed,'2026-10-21');
-  assert.equal(courseEligibility.find(x=>x.stateCode==='AZ'&&x.licenseKey===licenseKey).providerAcceptance.status,'recognized');
-  assert.equal(result.courseMatches.length,0);
+  const gate=courseEligibility.find(x=>x.stateCode==='AZ'&&x.licenseKey===licenseKey);
+  assert.equal(gate.providerAcceptance.status,'recognized');
+  assert.equal(gate.status,'verified');
+  assert.equal(gate.reviewedAt,'2026-12-05');
+  assert.equal(result.courseMatches.length,5);
  }
 });
 

@@ -68,3 +68,24 @@ See the release receipt in the session record. The regression suite now pins the
 Findings that stay open with the course owner, not the Finder: the Telehealth certificate prints "3.0 CE Hours" rather than the approved "3.0 NBCC CE Hours (1.75 Law and Ethics)"; the Theories evaluation has no program date or version line, no "met expectations" item and only one required item; the Theories exam states no attempt limit and offers "Retake" after a pass; and the five Theories case videos have downloadable transcripts but no captions.
 
 Test submissions and certificates for all three courses were deleted and the account was unenrolled from all three. Finder matching is unchanged by this follow-up.
+
+## Arizona and course-owner follow-up (later on December 5)
+
+**Arizona enabled.** Adam approved adding Arizona. A.A.C. R4-6-802(D)(1) was re-read in Supp. 25-3 and is unchanged: Arizona accepts NBCC-approved continuing education, including approved online providers. The Board's CE tracker directions say the same. R4-6-803(B) requires a signed certificate with the program title, sponsor name, address and telephone, presenter, program date and clock hours. Issued EduCare certificates print each element. The v9 template carried an outdated telephone number, so v10 was installed first (below). Arizona LPC, LMFT and LCSW now receive HIPAA/FERPA, Systems, Crisis, Telehealth and Theories as general CE. The learner condition says these hours are not claimed for Arizona's required ethics or mental-health-law, cultural, technology or tutorial hours, and asks learners to keep each certificate for 24 months after renewal. Arizona BCBA stays unmatched. Verified combinations: 20.
+
+| Combination | Courses after this follow-up |
+|---|---|
+| California LPCC, LMFT, LCSW | HIPAA/FERPA 5, Systems 3, Minor Consent 1, Crisis 6, Telehealth 3, Theories 4 |
+| Other 17 verified combinations (AZ LPC, LMFT, LCSW plus the 14 listed above) | HIPAA/FERPA, Systems, Crisis, Telehealth, Theories |
+| New Mexico social work, Connecticut LMFT and LCSW, all conditional and unresolved rows, psychologists, BCBA, BCaBA | None |
+
+**Certificate template v10 on every NBCC course.** HIPAA/FERPA, Counseling Systems, Minor Consent and Counseling Theories were moved from v9 to the same v10 file that Crisis uses. The only change is the telephone, (951) 338-6744. Read-back shows that file on all five of those certificate units. Telehealth keeps its own v10 variant (`v10_Telehealth`), which was not changed. The Theories certificate editor renders the new number. The form field names are identical, so the name, title, date, credits and license mappings carry over.
+
+**Telehealth certificate label.** Adam keeps "3.0 CE Hours" as is.
+
+**Counseling Theories fixes (on Adam's instruction).**
+- Evaluation now matches the audited Telehealth evaluation. It has a program-date line ("home study, course version 1.0, revised December 5, 2026; your submission date is recorded as the program completion date") and a required "Did this program meet your expectations?" item (Yes, Partially, No). Rating items 1 to 13 are required and the two open comments stay optional. The platform item reads "for this course". The accommodations item gained its missing 0 = N/A option.
+- Final exam: 3 attempts, retake offered only after a failed attempt, 80% to pass. The exam intro, the Welcome page ("You will have 3 attempts to pass the assessment"), the course page ("(3 attempts)") and the syllabus PDF ("up to 3 attempts", revised December 5, 2026) now say so. The November 7 syllabus is kept in the course folder's Published Snapshots.
+- Captions: all five case videos already carry burned-in open captions. Frames sampled in every video match the verbatim transcripts word for word. Each video's "Download Transcript Here" button resolves to its transcript PDF (HTTP 200). No separate caption track was added, because it would duplicate the on-screen text. A toggleable track remains optional.
+
+No MailerLite item was created.

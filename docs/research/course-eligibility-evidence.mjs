@@ -100,14 +100,20 @@ export const courseEligibility = [
     "stateCode": "AZ",
     "stateName": "Arizona",
     "licenseKey": "lpc-lpcc-lmhc",
-    "status": "conditional",
-    "reviewedAt": "2026-10-21",
-    "courseIds": [],
+    "status": "verified",
+    "reviewedAt": "2026-12-05",
+    "courseIds": [
+      "nbcc-hipaa-ferpa-school-based",
+      "nbcc-counseling-systems",
+      "nbcc-crisis-assessment-schools",
+      "nbcc-telehealth-in-schools",
+      "nbcc-counseling-theories"
+    ],
     "sources": [
       "https://apps.azsos.gov/public_services/Title_04/4-06.pdf",
       "https://bbhe.az.gov/sites/default/files/pdfs/CEU%20Tracker%20directions.pdf"
     ],
-    "notes": "Arizona recognizes NBCC-approved education, including approved online vendors. EduCare NBCC Home Study authorization is verified. R4-6-803(B) requires completion evidence to include the sponsor telephone number, presenter, date and clock hours. EduCare's current certificate lacks the telephone number; no course recommendations enabled pending that correction.",
+    "notes": "Arizona recognizes NBCC-approved education, including approved online vendors (R4-6-802(D)(1); Board CE tracker). EduCare NBCC Home Study authorization is verified. Rule text re-read December 5, 2026 in Supp. 25-3 and unchanged. R4-6-803(B) requires a signed certificate with program title, sponsor name, address and telephone, presenter, program date and clock hours. Issued EduCare certificates print each element; template v10 carries the current telephone. Enabled December 5, 2026 on Adam's approval for the five general courses; no mandatory-topic credit is claimed.",
     "providerAcceptance": {
       "status": "recognized",
       "reviewedAt": "2026-10-21",
@@ -122,14 +128,20 @@ export const courseEligibility = [
     "stateCode": "AZ",
     "stateName": "Arizona",
     "licenseKey": "lmft",
-    "status": "conditional",
-    "reviewedAt": "2026-10-21",
-    "courseIds": [],
+    "status": "verified",
+    "reviewedAt": "2026-12-05",
+    "courseIds": [
+      "nbcc-hipaa-ferpa-school-based",
+      "nbcc-counseling-systems",
+      "nbcc-crisis-assessment-schools",
+      "nbcc-telehealth-in-schools",
+      "nbcc-counseling-theories"
+    ],
     "sources": [
       "https://apps.azsos.gov/public_services/Title_04/4-06.pdf",
       "https://bbhe.az.gov/sites/default/files/pdfs/CEU%20Tracker%20directions.pdf"
     ],
-    "notes": "Arizona recognizes NBCC-approved education, including approved online vendors. EduCare NBCC Home Study authorization is verified. R4-6-803(B) requires completion evidence to include the sponsor telephone number, presenter, date and clock hours. EduCare's current certificate lacks the telephone number; no course recommendations enabled pending that correction.",
+    "notes": "Arizona recognizes NBCC-approved education, including approved online vendors (R4-6-802(D)(1); Board CE tracker). EduCare NBCC Home Study authorization is verified. Rule text re-read December 5, 2026 in Supp. 25-3 and unchanged. R4-6-803(B) requires a signed certificate with program title, sponsor name, address and telephone, presenter, program date and clock hours. Issued EduCare certificates print each element; template v10 carries the current telephone. Enabled December 5, 2026 on Adam's approval for the five general courses; no mandatory-topic credit is claimed.",
     "providerAcceptance": {
       "status": "recognized",
       "reviewedAt": "2026-10-21",
@@ -144,14 +156,20 @@ export const courseEligibility = [
     "stateCode": "AZ",
     "stateName": "Arizona",
     "licenseKey": "lcsw-lisw",
-    "status": "conditional",
-    "reviewedAt": "2026-10-21",
-    "courseIds": [],
+    "status": "verified",
+    "reviewedAt": "2026-12-05",
+    "courseIds": [
+      "nbcc-hipaa-ferpa-school-based",
+      "nbcc-counseling-systems",
+      "nbcc-crisis-assessment-schools",
+      "nbcc-telehealth-in-schools",
+      "nbcc-counseling-theories"
+    ],
     "sources": [
       "https://apps.azsos.gov/public_services/Title_04/4-06.pdf",
       "https://bbhe.az.gov/sites/default/files/pdfs/CEU%20Tracker%20directions.pdf"
     ],
-    "notes": "Arizona recognizes NBCC-approved education, including approved online vendors. EduCare NBCC Home Study authorization is verified. R4-6-803(B) requires completion evidence to include the sponsor telephone number, presenter, date and clock hours. EduCare's current certificate lacks the telephone number; no course recommendations enabled pending that correction.",
+    "notes": "Arizona recognizes NBCC-approved education, including approved online vendors (R4-6-802(D)(1); Board CE tracker). EduCare NBCC Home Study authorization is verified. Rule text re-read December 5, 2026 in Supp. 25-3 and unchanged. R4-6-803(B) requires a signed certificate with program title, sponsor name, address and telephone, presenter, program date and clock hours. Issued EduCare certificates print each element; template v10 carries the current telephone. Enabled December 5, 2026 on Adam's approval for the five general courses; no mandatory-topic credit is claimed.",
     "providerAcceptance": {
       "status": "recognized",
       "reviewedAt": "2026-10-21",

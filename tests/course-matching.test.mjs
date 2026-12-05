@@ -29,10 +29,17 @@ test('reviewed Ohio combinations receive the published nationally relevant cours
  assert.ok(result.courseMatches.every(x=>!x.id.includes('minor-consent')&&x.eligibilitySources.length===2));
  }
 });
-test('conditional Oregon and Arizona rules do not become recommendations',()=>{
+test('conditional Oregon rules do not become recommendations',()=>{
  const base=lookupRequirement('CA','lpc-lpcc-lmhc');
- for(const stateCode of ['OR','AZ']){
- assert.equal(createRequirementLookup([{...base,stateCode}]).lookupRequirement(stateCode,base.licenseKey).courseMatches.length,0);
+ assert.equal(createRequirementLookup([{...base,stateCode:'OR'}]).lookupRequirement('OR',base.licenseKey).courseMatches.length,0);
+});
+test('Arizona LPC, LMFT and LCSW receive the five general courses without Minor Consent',()=>{
+ for(const licenseKey of ['lpc-lpcc-lmhc','lmft','lcsw-lisw']){
+ const base=lookupRequirement('CA','lpc-lpcc-lmhc');
+ const matches=createRequirementLookup([{...base,stateCode:'AZ',licenseKey}]).lookupRequirement('AZ',licenseKey).courseMatches;
+ assert.deepEqual(matches.map(x=>x.creditValue),[5,3,6,3,4]);
+ assert.ok(matches.every(x=>!x.id.includes('minor-consent')&&x.matchType==='general'&&x.categoryCredit===null));
+ assert.ok(matches.every(x=>x.learnerConditions.some(c=>/not claimed for Arizona's required/.test(c)&&/24 months/.test(c))));
  }
 });
 

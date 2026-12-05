@@ -98,11 +98,12 @@ tracked separately under `providerAcceptance` in that audit evidence; recognitio
 course. See `docs/research/provider-acceptance-review.md` for the current findings.
 As of the December 5, 2026 catalog update, California recommends HIPAA/FERPA,
 Counseling Systems, Minor Consent, Crisis Assessment, Telehealth in Schools and
-Counseling Theories. The other 14 verified combinations receive the same courses
-except Minor Consent, which stays California-only. See the December 5 section below
-and docs/research/catalog-update-20261205.md. Texas LPC, LMFT and LCSW
-are enabled only through the remaining-half provider allocation. Arizona and New Mexico
-social work remain held. See docs/research/course-readiness-followup-20261021.md.
+Counseling Theories. The other 17 verified combinations receive the same courses
+except Minor Consent, which stays California-only. Arizona LPC, LMFT and LCSW were
+enabled later on December 5 (see the Arizona section below). See
+docs/research/catalog-update-20261205.md. Texas LPC, LMFT and LCSW
+are enabled only through the remaining-half provider allocation. New Mexico
+social work remains held. See docs/research/course-readiness-followup-20261021.md.
 See docs/research/state-verification-20261021.md for the latest state findings.
 This review does not establish mandatory-topic credit or independently audit
 instructional hours. Coming-soon BACB courses are excluded. Review availability
@@ -263,3 +264,23 @@ test-learner run remain unrecorded. Evidence and open items for all three course
 in `docs/research/catalog-update-20261205.md`. Release scripts use `20261205-1`; the
 integration template supplies `20261205-1-public` for the next host save. The live
 iframe needs no markup change because the deployed index loads the new module version.
+
+## Arizona enabled (December 5, 2026)
+
+Arizona LPC, LMFT and LCSW now receive the five general courses: HIPAA/FERPA,
+Counseling Systems, Crisis Assessment, Telehealth in Schools and Counseling Theories,
+as general renewal CE only. Minor Consent stays California-only. That makes 20
+verified state/profession combinations. Arizona BCBA remains unmatched.
+
+Evidence: Arizona accepts NBCC-approved continuing education, including approved
+online providers (A.A.C. R4-6-802(D)(1), re-read in Supp. 25-3, and the Board's CE
+tracker directions). EduCare's NBCC Home Study authorization is verified. R4-6-803(B)
+requires a signed certificate showing program title, sponsor name, address and
+telephone, presenter, program date and clock hours. Issued EduCare certificates print
+each element. The certificate template on all five courses is v10, which carries the
+current telephone. The learner condition says these are general hours, not Arizona's
+ethics, mental-health-law, cultural, technology or tutorial hours, and asks learners
+to keep each certificate for 24 months after renewal.
+
+Enabled on Adam's approval. Release scripts and the integration template now use
+`20261205-2` (`20261205-2-public`).
