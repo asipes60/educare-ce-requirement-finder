@@ -62,9 +62,9 @@ See the release receipt in the session record. The regression suite now pins the
 | Course | Result |
 |---|---|
 | Telehealth | Sequential gating works; 5 knowledge checks and the evaluation submitted; final exam delivers 25 of 30 (5 per module), 80% to pass, 3 attempts; post-pass feedback shows answers and rationales; certificate issued with name, title, date, "3.0 CE Hours" and license |
-| Crisis | 46 learner-visible units; 10 knowledge checks, evaluation and final exam (40 of 60, 80%, 3 attempts) completed; certificate blocked by the legacy unit until it was removed; learner-side claim after the fix not yet re-run |
+| Crisis | 46 learner-visible units; 10 knowledge checks, evaluation and final exam (40 of 60, 80%, 3 attempts) completed; certificate blocked by the legacy unit until it was removed; after the fix the learner claimed the certificate, issued with name, title, date, "6.0 CE Hours" and license |
 | Counseling Theories | Gating works; evaluation and final exam (25 questions, 80%) completed; certificate issued with name, title, date, "4 CE Hours" and license |
 
 Findings that stay open with the course owner, not the Finder: the Telehealth certificate prints "3.0 CE Hours" rather than the approved "3.0 NBCC CE Hours (1.75 Law and Ethics)"; the Theories evaluation has no program date or version line, no "met expectations" item and only one required item; the Theories exam states no attempt limit and offers "Retake" after a pass; and the five Theories case videos have downloadable transcripts but no captions.
 
-Test submissions and certificates for Telehealth and Theories were deleted and the account was unenrolled from both. Finder matching is unchanged by this follow-up.
+Test submissions and certificates for all three courses were deleted and the account was unenrolled from all three. Finder matching is unchanged by this follow-up.
