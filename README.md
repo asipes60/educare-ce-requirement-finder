@@ -96,10 +96,11 @@ State/profession provider and delivery-method evidence is recorded separately in
 complete 150-row review queue. Only verified evidence rows yield recommendations. Provider approval pathways are
 tracked separately under `providerAcceptance` in that audit evidence; recognition alone never enables a
 course. See `docs/research/provider-acceptance-review.md` for the current findings.
-California currently recommends HIPAA/FERPA, Counseling Systems and Minor Consent.
-Systems now has all six sections published for paid learners. Counseling Theories
-remains excluded pending its Draft sections and completion-template checks. Reviewed
-non-California combinations include HIPAA/FERPA and Systems. Texas LPC, LMFT and LCSW
+As of the December 5, 2026 catalog update, California recommends HIPAA/FERPA,
+Counseling Systems, Minor Consent, Crisis Assessment, Telehealth in Schools and
+Counseling Theories. The other 14 verified combinations receive the same courses
+except Minor Consent, which stays California-only. See the December 5 section below
+and docs/research/catalog-update-20261205.md. Texas LPC, LMFT and LCSW
 are enabled only through the remaining-half provider allocation. Arizona and New Mexico
 social work remain held. See docs/research/course-readiness-followup-20261021.md.
 See docs/research/state-verification-20261021.md for the latest state findings.
@@ -237,6 +238,28 @@ Public course and requirement objects use explicit field lists. Both deployment
 builds include only the browser runtime modules, excluding the private registry
 importer. The regression checks cover all 300 requirement selections, the
 unverified course holds, excluded draft courses, and Texas/Virginia/Washington
-learner conditions. Release scripts use `20261023-1`. The corrected app was verified through the
-existing live LearnWorlds iframe. The integration template supplies
-`20261023-1-public` for the next host save; no host markup change was required.
+learner conditions. That release used `20261023-1`. The corrected app was verified through the
+existing live LearnWorlds iframe.
+
+## Catalog update: three published courses added (December 5, 2026)
+
+The live catalog and the EduCare Courses Airtable base both list six published NBCC
+courses. Three were missing from matching and are now recommended in all 17 verified
+state/profession combinations, as general renewal CE only (`matchType: general`,
+`categoryCredit: null`):
+
+- Crisis Assessment in Schools: Suicide Risk Assessment and Intervention for School-Based Clinicians, 6 CE hours
+- Telehealth in Schools: Legal, Ethical, and Clinical Standards, 3 CE hours
+- Counseling Theories for School-Based Practice, 4 CE hours
+
+No state gate, learner condition or provider pathway changed. Minor Consent stays
+California-only. Arizona, New Mexico social work and every unresolved or conditional
+combination still show no courses. No mandatory-topic credit is claimed, including
+California's suicide-risk, telehealth or law-and-ethics categories.
+
+Counseling Theories was added on Adam's explicit approval on December 5, lifting the
+October 21 Finder hold while its course evaluation, media-accessibility review and
+test-learner run remain unrecorded. Evidence and open items for all three courses are
+in `docs/research/catalog-update-20261205.md`. Release scripts use `20261205-1`; the
+integration template supplies `20261205-1-public` for the next host save. The live
+iframe needs no markup change because the deployed index loads the new module version.

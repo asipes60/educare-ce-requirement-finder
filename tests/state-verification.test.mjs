@@ -43,16 +43,21 @@ test('Texas records state the combined other-provider allocation without calling
   assert.match(summary,/not an online.course cap/i);
   assert.match(summary,/CE Broker/i);
   assert.equal(result.lastReviewed,'2026-10-21');
-  assert.deepEqual(result.courseMatches.map(x=>x.id),['nbcc-hipaa-ferpa-school-based','nbcc-counseling-systems']);
+  assert.deepEqual(result.courseMatches.map(x=>x.id),['nbcc-hipaa-ferpa-school-based','nbcc-counseling-systems','nbcc-crisis-assessment-schools','nbcc-telehealth-in-schools','nbcc-counseling-theories']);
   assert.ok(result.courseMatches.every(x=>x.categoryCredit===null));
   assert.equal(courseEligibility.find(x=>x.stateCode==='TX'&&x.licenseKey===licenseKey).providerAcceptance.status,'recognized');
  }
 });
 
-test('Counseling Theories remains excluded until its required draft sections and certificate are fixed',()=>{
+test('December 2026 published courses appear only through verified evidence gates as general CE',()=>{
  for(const record of cache.records){
   const result=lookup(record.stateCode,record.licenseKey);
-  assert.ok(result.courseMatches.every(x=>x.id!=='nbcc-counseling-theories'));
+  const gate=courseEligibility.find(x=>x.stateCode===record.stateCode&&x.licenseKey===record.licenseKey);
+  for(const id of ['nbcc-crisis-assessment-schools','nbcc-telehealth-in-schools','nbcc-counseling-theories']){
+   const match=result.courseMatches.find(x=>x.id===id);
+   assert.equal(Boolean(match),record.status==='verified'&&gate?.status==='verified'&&gate.courseIds.includes(id),record.stateCode+':'+record.licenseKey+':'+id);
+   if(match){assert.equal(match.matchType,'general');assert.equal(match.categoryCredit,null);}
+  }
  }
 });
 

@@ -50,7 +50,9 @@ test("the browser matching catalog contains only verified pairs and published co
   assert.ok(courseEligibility.every(row => row.status === "verified"));
   assert.ok(educareCourses.every(course => course.status === "available" && course.approvalStatus === "approved"));
   assert.doesNotMatch(JSON.stringify({ courseEligibility, educareCourses }), internalFields);
-  assert.ok(educareCourses.every(course => course.id !== "nbcc-counseling-theories"));
+  assert.deepEqual(educareCourses.map(course => course.id), ["nbcc-hipaa-ferpa-school-based", "nbcc-counseling-systems",
+    "nbcc-california-minor-consent", "nbcc-crisis-assessment-schools", "nbcc-telehealth-in-schools", "nbcc-counseling-theories"]);
+  assert.ok(educareCourses.every(course => course.matchType === "general" && course.categoryCredit === null));
 });
 
 test("no course section or internal approval explanation appears for unmatched selections", async () => {
@@ -65,7 +67,7 @@ test("no course section or internal approval explanation appears for unmatched s
 
 test("verified course cards retain learner restrictions without audit commentary", async () => {
   const render = await startApp();
-  assert.equal((render("CA", "lpc-lpcc-lmhc").match(/class="course-card"/g) || []).length, 3);
+  assert.equal((render("CA", "lpc-lpcc-lmhc").match(/class="course-card"/g) || []).length, 6);
   for (const [license, hours] of [["lpc-lpcc-lmhc", 12], ["lmft", 15], ["lcsw-lisw", 15]]) {
     const html = render("TX", license);
     assert.match(html, new RegExp("at most " + hours + " hours", "i"));

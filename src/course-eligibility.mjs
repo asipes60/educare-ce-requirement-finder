@@ -8,7 +8,10 @@ export const courseEligibility = [
     "courseIds": [
       "nbcc-hipaa-ferpa-school-based",
       "nbcc-counseling-systems",
-      "nbcc-california-minor-consent"
+      "nbcc-california-minor-consent",
+      "nbcc-crisis-assessment-schools",
+      "nbcc-telehealth-in-schools",
+      "nbcc-counseling-theories"
     ],
     "sources": [
       "https://www.bbs.ca.gov/licensees/cont_ed.html"
@@ -23,7 +26,10 @@ export const courseEligibility = [
     "courseIds": [
       "nbcc-hipaa-ferpa-school-based",
       "nbcc-counseling-systems",
-      "nbcc-california-minor-consent"
+      "nbcc-california-minor-consent",
+      "nbcc-crisis-assessment-schools",
+      "nbcc-telehealth-in-schools",
+      "nbcc-counseling-theories"
     ],
     "sources": [
       "https://www.bbs.ca.gov/licensees/cont_ed.html"
@@ -38,7 +44,10 @@ export const courseEligibility = [
     "courseIds": [
       "nbcc-hipaa-ferpa-school-based",
       "nbcc-counseling-systems",
-      "nbcc-california-minor-consent"
+      "nbcc-california-minor-consent",
+      "nbcc-crisis-assessment-schools",
+      "nbcc-telehealth-in-schools",
+      "nbcc-counseling-theories"
     ],
     "sources": [
       "https://www.bbs.ca.gov/licensees/cont_ed.html"
@@ -52,7 +61,10 @@ export const courseEligibility = [
     "reviewedAt": "2026-10-20",
     "courseIds": [
       "nbcc-hipaa-ferpa-school-based",
-      "nbcc-counseling-systems"
+      "nbcc-counseling-systems",
+      "nbcc-crisis-assessment-schools",
+      "nbcc-telehealth-in-schools",
+      "nbcc-counseling-theories"
     ],
     "sources": [
       "https://portal.ct.gov/dph/practitioner-licensing--investigations/professional-counselor/continuing-education"
@@ -68,7 +80,10 @@ export const courseEligibility = [
     "reviewedAt": "2026-10-20",
     "courseIds": [
       "nbcc-hipaa-ferpa-school-based",
-      "nbcc-counseling-systems"
+      "nbcc-counseling-systems",
+      "nbcc-crisis-assessment-schools",
+      "nbcc-telehealth-in-schools",
+      "nbcc-counseling-theories"
     ],
     "sources": [
       "https://www.rld.nm.gov/boards-and-commissions/individual-boards-and-commissions/counseling-and-therapy-practice/instructors-training-requirements-and-continuing-education/"
@@ -84,7 +99,10 @@ export const courseEligibility = [
     "reviewedAt": "2026-10-20",
     "courseIds": [
       "nbcc-hipaa-ferpa-school-based",
-      "nbcc-counseling-systems"
+      "nbcc-counseling-systems",
+      "nbcc-crisis-assessment-schools",
+      "nbcc-telehealth-in-schools",
+      "nbcc-counseling-theories"
     ],
     "sources": [
       "https://www.rld.nm.gov/boards-and-commissions/individual-boards-and-commissions/counseling-and-therapy-practice/instructors-training-requirements-and-continuing-education/"
@@ -100,7 +118,10 @@ export const courseEligibility = [
     "reviewedAt": "2026-10-20",
     "courseIds": [
       "nbcc-hipaa-ferpa-school-based",
-      "nbcc-counseling-systems"
+      "nbcc-counseling-systems",
+      "nbcc-crisis-assessment-schools",
+      "nbcc-telehealth-in-schools",
+      "nbcc-counseling-theories"
     ],
     "sources": [
       "https://codes.ohio.gov/ohio-administrative-code/rule-4757-9-05",
@@ -117,7 +138,10 @@ export const courseEligibility = [
     "reviewedAt": "2026-10-20",
     "courseIds": [
       "nbcc-hipaa-ferpa-school-based",
-      "nbcc-counseling-systems"
+      "nbcc-counseling-systems",
+      "nbcc-crisis-assessment-schools",
+      "nbcc-telehealth-in-schools",
+      "nbcc-counseling-theories"
     ],
     "sources": [
       "https://codes.ohio.gov/ohio-administrative-code/rule-4757-9-05",
@@ -134,7 +158,10 @@ export const courseEligibility = [
     "reviewedAt": "2026-10-20",
     "courseIds": [
       "nbcc-hipaa-ferpa-school-based",
-      "nbcc-counseling-systems"
+      "nbcc-counseling-systems",
+      "nbcc-crisis-assessment-schools",
+      "nbcc-telehealth-in-schools",
+      "nbcc-counseling-theories"
     ],
     "sources": [
       "https://codes.ohio.gov/ohio-administrative-code/rule-4757-9-05",
@@ -151,7 +178,10 @@ export const courseEligibility = [
     "reviewedAt": "2026-10-21",
     "courseIds": [
       "nbcc-hipaa-ferpa-school-based",
-      "nbcc-counseling-systems"
+      "nbcc-counseling-systems",
+      "nbcc-crisis-assessment-schools",
+      "nbcc-telehealth-in-schools",
+      "nbcc-counseling-theories"
     ],
     "sources": [
       "https://bhec.texas.gov/wp-content/uploads/2026/03/LPC-Rulebook-2026-March.pdf",
@@ -169,7 +199,10 @@ export const courseEligibility = [
     "reviewedAt": "2026-10-21",
     "courseIds": [
       "nbcc-hipaa-ferpa-school-based",
-      "nbcc-counseling-systems"
+      "nbcc-counseling-systems",
+      "nbcc-crisis-assessment-schools",
+      "nbcc-telehealth-in-schools",
+      "nbcc-counseling-theories"
     ],
     "sources": [
       "https://bhec.texas.gov/wp-content/uploads/2026/03/MFT-Rulebook-2026-March.pdf",
@@ -187,7 +220,10 @@ export const courseEligibility = [
     "reviewedAt": "2026-10-21",
     "courseIds": [
       "nbcc-hipaa-ferpa-school-based",
-      "nbcc-counseling-systems"
+      "nbcc-counseling-systems",
+      "nbcc-crisis-assessment-schools",
+      "nbcc-telehealth-in-schools",
+      "nbcc-counseling-theories"
     ],
     "sources": [
       "https://bhec.texas.gov/wp-content/uploads/2026/04/SW-Rulebook-2026-March.pdf",
@@ -205,7 +241,10 @@ export const courseEligibility = [
     "reviewedAt": "2026-10-20",
     "courseIds": [
       "nbcc-hipaa-ferpa-school-based",
-      "nbcc-counseling-systems"
+      "nbcc-counseling-systems",
+      "nbcc-crisis-assessment-schools",
+      "nbcc-telehealth-in-schools",
+      "nbcc-counseling-theories"
     ],
     "sources": [
       "https://www.dhp.virginia.gov/Boards/Counseling/PractitionerResources/ContinuedCompetency/LPC/"
@@ -221,7 +260,10 @@ export const courseEligibility = [
     "reviewedAt": "2026-10-20",
     "courseIds": [
       "nbcc-hipaa-ferpa-school-based",
-      "nbcc-counseling-systems"
+      "nbcc-counseling-systems",
+      "nbcc-crisis-assessment-schools",
+      "nbcc-telehealth-in-schools",
+      "nbcc-counseling-theories"
     ],
     "sources": [
       "https://www.dhp.virginia.gov/Boards/Counseling/PractitionerResources/ContinuedCompetency/LMFT/"
@@ -237,7 +279,10 @@ export const courseEligibility = [
     "reviewedAt": "2026-10-20",
     "courseIds": [
       "nbcc-hipaa-ferpa-school-based",
-      "nbcc-counseling-systems"
+      "nbcc-counseling-systems",
+      "nbcc-crisis-assessment-schools",
+      "nbcc-telehealth-in-schools",
+      "nbcc-counseling-theories"
     ],
     "sources": [
       "https://app.leg.wa.gov/wac/default.aspx?cite=246-809-610"
@@ -253,7 +298,10 @@ export const courseEligibility = [
     "reviewedAt": "2026-10-20",
     "courseIds": [
       "nbcc-hipaa-ferpa-school-based",
-      "nbcc-counseling-systems"
+      "nbcc-counseling-systems",
+      "nbcc-crisis-assessment-schools",
+      "nbcc-telehealth-in-schools",
+      "nbcc-counseling-theories"
     ],
     "sources": [
       "https://app.leg.wa.gov/wac/default.aspx?cite=246-809-610"
@@ -269,7 +317,10 @@ export const courseEligibility = [
     "reviewedAt": "2026-10-20",
     "courseIds": [
       "nbcc-hipaa-ferpa-school-based",
-      "nbcc-counseling-systems"
+      "nbcc-counseling-systems",
+      "nbcc-crisis-assessment-schools",
+      "nbcc-telehealth-in-schools",
+      "nbcc-counseling-theories"
     ],
     "sources": [
       "https://app.leg.wa.gov/wac/default.aspx?cite=246-809-610"
