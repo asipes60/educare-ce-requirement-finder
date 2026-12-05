@@ -1,6 +1,66 @@
 // Public verified matching allowlist. Full audit evidence stays outside the deployed app.
 export const courseEligibility = [
   {
+    "stateCode": "AZ",
+    "licenseKey": "lpc-lpcc-lmhc",
+    "status": "verified",
+    "reviewedAt": "2026-12-05",
+    "courseIds": [
+      "nbcc-hipaa-ferpa-school-based",
+      "nbcc-counseling-systems",
+      "nbcc-crisis-assessment-schools",
+      "nbcc-telehealth-in-schools",
+      "nbcc-counseling-theories"
+    ],
+    "sources": [
+      "https://apps.azsos.gov/public_services/Title_04/4-06.pdf",
+      "https://bbhe.az.gov/sites/default/files/pdfs/CEU%20Tracker%20directions.pdf"
+    ],
+    "learnerConditions": [
+      "Choose courses relevant to the scope of practice of your license. These count as general hours; they are not claimed for Arizona's required ethics or mental health law, cultural considerations, technology or Arizona tutorial hours. Keep each certificate for 24 months after renewal."
+    ]
+  },
+  {
+    "stateCode": "AZ",
+    "licenseKey": "lmft",
+    "status": "verified",
+    "reviewedAt": "2026-12-05",
+    "courseIds": [
+      "nbcc-hipaa-ferpa-school-based",
+      "nbcc-counseling-systems",
+      "nbcc-crisis-assessment-schools",
+      "nbcc-telehealth-in-schools",
+      "nbcc-counseling-theories"
+    ],
+    "sources": [
+      "https://apps.azsos.gov/public_services/Title_04/4-06.pdf",
+      "https://bbhe.az.gov/sites/default/files/pdfs/CEU%20Tracker%20directions.pdf"
+    ],
+    "learnerConditions": [
+      "Choose courses relevant to the scope of practice of your license. These count as general hours; they are not claimed for Arizona's required ethics or mental health law, cultural considerations, technology or Arizona tutorial hours. Keep each certificate for 24 months after renewal."
+    ]
+  },
+  {
+    "stateCode": "AZ",
+    "licenseKey": "lcsw-lisw",
+    "status": "verified",
+    "reviewedAt": "2026-12-05",
+    "courseIds": [
+      "nbcc-hipaa-ferpa-school-based",
+      "nbcc-counseling-systems",
+      "nbcc-crisis-assessment-schools",
+      "nbcc-telehealth-in-schools",
+      "nbcc-counseling-theories"
+    ],
+    "sources": [
+      "https://apps.azsos.gov/public_services/Title_04/4-06.pdf",
+      "https://bbhe.az.gov/sites/default/files/pdfs/CEU%20Tracker%20directions.pdf"
+    ],
+    "learnerConditions": [
+      "Choose courses relevant to the scope of practice of your license. These count as general hours; they are not claimed for Arizona's required ethics or mental health law, cultural considerations, technology or Arizona tutorial hours. Keep each certificate for 24 months after renewal."
+    ]
+  },
+  {
     "stateCode": "CA",
     "licenseKey": "lpc-lpcc-lmhc",
     "status": "verified",
