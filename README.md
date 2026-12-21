@@ -295,3 +295,8 @@ gate, learner condition or provider pathway changed, and no mandatory-topic cred
 claimed. No Growth Hub change: its `Course Match IDs` field is empty and unused by
 matching. Release scripts use `20261221-1`. Evidence and carried-forward course items
 are in `docs/research/catalog-update-20261221.md`.
+
+The same update adds the two courses published December 12 that matching had missed:
+Navigating IEPs and 504s as a School-Based Clinician (4 CE hours) and School Avoidance
+and Chronic Absenteeism (3 CE hours), on the same general-CE terms. California then
+shows nine courses and the other 17 verified combinations show eight.

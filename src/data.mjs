@@ -253,5 +253,33 @@ export const educareCourses = [
     "matchType": "general",
     "categoryCredit": null,
     "lastReviewed": "2026-12-21"
+  },
+  {
+    "id": "nbcc-iep-504-school-based",
+    "title": "Navigating IEPs and 504s as a School-Based Clinician",
+    "creditValue": 4,
+    "creditUnit": "CE hours",
+    "url": "https://educarecomplete.com/course/navigating-iep-and-504-as-a-school-based-clinician",
+    "track": "NBCC",
+    "status": "available",
+    "approvalStatus": "approved",
+    "providerStatement": "EduCare, LLC, NBCC ACEP No. 8109.",
+    "matchType": "general",
+    "categoryCredit": null,
+    "lastReviewed": "2026-12-21"
+  },
+  {
+    "id": "nbcc-school-avoidance",
+    "title": "School Avoidance and Chronic Absenteeism: Clinical Assessment, Intervention, and Reentry Planning",
+    "creditValue": 3,
+    "creditUnit": "CE hours",
+    "url": "https://educarecomplete.com/course/school-avoidance-and-chronic-absenteeism-clinical-assessment-intervention-and-reentry-planning",
+    "track": "NBCC",
+    "status": "available",
+    "approvalStatus": "approved",
+    "providerStatement": "EduCare, LLC, NBCC ACEP No. 8109.",
+    "matchType": "general",
+    "categoryCredit": null,
+    "lastReviewed": "2026-12-21"
   }
 ];

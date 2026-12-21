@@ -60,7 +60,7 @@ describe("CE requirement lookup", () => {
   it("keeps conservative course matching from implying pending NBCC approval", () => {
     const result = lookupRequirement("CA", "lpc-lpcc-lmhc");
 
-    assert.equal(result.courseMatches.length, 7);
+    assert.equal(result.courseMatches.length, 9);
     assert.doesNotMatch(JSON.stringify(result), /NBCC approved/i);
   });
 

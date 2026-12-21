@@ -45,3 +45,16 @@ No Growth Hub change. Matching is derived in `src/course-eligibility.mjs` and `s
 ## Release
 
 Module query versions move from `20261205-2` to `20261221-1`. The LearnWorlds host iframe keeps `?v=20261205-2-public`; the deployed index loads the new module versions.
+
+## Catalog drift: two December 12 courses (separate commit)
+
+The same check found two more published NBCC courses missing from matching. The EduCare Courses base lists nine Published NBCC records; the Finder knew six before this update.
+
+| Course | Record | Credit and price | Live page (December 21) |
+|---|---|---|---|
+| Navigating IEPs and 504s as a School-Based Clinician (NBCC-2026-006) | `rec54GAEiyZpz3HNS` | 4.0 CE hours, $59.99; Content Areas 6 and 8 | Public, 4.0 NBCC CE hours, $59.99, home study text and video |
+| School Avoidance and Chronic Absenteeism: Clinical Assessment, Intervention, and Reentry Planning (NBCC-2026-011) | `recCz8HHhaYCNS0wX` | 3.0 CE hours, $49.99; Content Areas 1 and 6 | Public, 3.0 NBCC CE hours, $49.99, home study text and video |
+
+Both were published December 12 on Adam's instruction. IEP/504's open flags list no blocking item (exam bank sign-off and attorney exception recorded December 12). They join the same 20 verified combinations as general CE, on the same reasoning as above, with no mandatory-topic credit. Both carry California legal callouts; the existing learner conditions already say California examples do not establish other states' law.
+
+With all three courses, California shows nine courses and the other 17 verified combinations show eight.

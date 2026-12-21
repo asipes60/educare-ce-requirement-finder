@@ -33,7 +33,7 @@ test('Arizona requirements distinguish current reporting choice and future techn
   assert.equal(gate.providerAcceptance.status,'recognized');
   assert.equal(gate.status,'verified');
   assert.equal(gate.reviewedAt,'2026-12-05');
-  assert.equal(result.courseMatches.length,6);
+  assert.equal(result.courseMatches.length,8);
  }
 });
 
@@ -46,7 +46,7 @@ test('Texas records state the combined other-provider allocation without calling
   assert.match(summary,/not an online.course cap/i);
   assert.match(summary,/CE Broker/i);
   assert.equal(result.lastReviewed,'2026-10-21');
-  assert.deepEqual(result.courseMatches.map(x=>x.id),['nbcc-hipaa-ferpa-school-based','nbcc-counseling-systems','nbcc-crisis-assessment-schools','nbcc-telehealth-in-schools','nbcc-counseling-theories','nbcc-measurement-based-care']);
+  assert.deepEqual(result.courseMatches.map(x=>x.id),['nbcc-hipaa-ferpa-school-based','nbcc-counseling-systems','nbcc-crisis-assessment-schools','nbcc-telehealth-in-schools','nbcc-counseling-theories','nbcc-measurement-based-care','nbcc-iep-504-school-based','nbcc-school-avoidance']);
   assert.ok(result.courseMatches.every(x=>x.categoryCredit===null));
   assert.equal(courseEligibility.find(x=>x.stateCode==='TX'&&x.licenseKey===licenseKey).providerAcceptance.status,'recognized');
  }
@@ -56,7 +56,7 @@ test('December 2026 published courses appear only through verified evidence gate
  for(const record of cache.records){
   const result=lookup(record.stateCode,record.licenseKey);
   const gate=courseEligibility.find(x=>x.stateCode===record.stateCode&&x.licenseKey===record.licenseKey);
-  for(const id of ['nbcc-crisis-assessment-schools','nbcc-telehealth-in-schools','nbcc-counseling-theories','nbcc-measurement-based-care']){
+  for(const id of ['nbcc-crisis-assessment-schools','nbcc-telehealth-in-schools','nbcc-counseling-theories','nbcc-measurement-based-care','nbcc-iep-504-school-based','nbcc-school-avoidance']){
    const match=result.courseMatches.find(x=>x.id===id);
    assert.equal(Boolean(match),record.status==='verified'&&gate?.status==='verified'&&gate.courseIds.includes(id),record.stateCode+':'+record.licenseKey+':'+id);
    if(match){assert.equal(match.matchType,'general');assert.equal(match.categoryCredit,null);}
