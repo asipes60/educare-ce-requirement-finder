@@ -239,5 +239,19 @@ export const educareCourses = [
     "matchType": "general",
     "categoryCredit": null,
     "lastReviewed": "2026-12-05"
+  },
+  {
+    "id": "nbcc-measurement-based-care",
+    "title": "Measurement-Based Care in School Mental Health: From Assessment to Treatment Outcomes",
+    "creditValue": 3,
+    "creditUnit": "CE hours",
+    "url": "https://educarecomplete.com/course/measurement-based-care-in-school-mental-health-from-assessment-to-treatment-outcomes",
+    "track": "NBCC",
+    "status": "available",
+    "approvalStatus": "approved",
+    "providerStatement": "EduCare, LLC, NBCC ACEP No. 8109.",
+    "matchType": "general",
+    "categoryCredit": null,
+    "lastReviewed": "2026-12-21"
   }
 ];

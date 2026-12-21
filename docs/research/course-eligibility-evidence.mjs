@@ -107,13 +107,14 @@ export const courseEligibility = [
       "nbcc-counseling-systems",
       "nbcc-crisis-assessment-schools",
       "nbcc-telehealth-in-schools",
-      "nbcc-counseling-theories"
+      "nbcc-counseling-theories",
+      "nbcc-measurement-based-care"
     ],
     "sources": [
       "https://apps.azsos.gov/public_services/Title_04/4-06.pdf",
       "https://bbhe.az.gov/sites/default/files/pdfs/CEU%20Tracker%20directions.pdf"
     ],
-    "notes": "Arizona recognizes NBCC-approved education, including approved online vendors (R4-6-802(D)(1); Board CE tracker). EduCare NBCC Home Study authorization is verified. Rule text re-read December 5, 2026 in Supp. 25-3 and unchanged. R4-6-803(B) requires a signed certificate with program title, sponsor name, address and telephone, presenter, program date and clock hours. Issued EduCare certificates print each element; template v10 carries the current telephone. Enabled December 5, 2026 on Adam's approval for the five general courses; no mandatory-topic credit is claimed.",
+    "notes": "Arizona recognizes NBCC-approved education, including approved online vendors (R4-6-802(D)(1); Board CE tracker). EduCare NBCC Home Study authorization is verified. Rule text re-read December 5, 2026 in Supp. 25-3 and unchanged. R4-6-803(B) requires a signed certificate with program title, sponsor name, address and telephone, presenter, program date and clock hours. Issued EduCare certificates print each element; template v10 carries the current telephone. Enabled December 5, 2026 on Adam's approval for the five general courses; no mandatory-topic credit is claimed. December 21, 2026: Measurement-Based Care in School Mental Health (3 CE hours) added on Adam's approval as general CE; this gate is unchanged and no mandatory-topic credit is claimed.",
     "providerAcceptance": {
       "status": "recognized",
       "reviewedAt": "2026-10-21",
@@ -135,13 +136,14 @@ export const courseEligibility = [
       "nbcc-counseling-systems",
       "nbcc-crisis-assessment-schools",
       "nbcc-telehealth-in-schools",
-      "nbcc-counseling-theories"
+      "nbcc-counseling-theories",
+      "nbcc-measurement-based-care"
     ],
     "sources": [
       "https://apps.azsos.gov/public_services/Title_04/4-06.pdf",
       "https://bbhe.az.gov/sites/default/files/pdfs/CEU%20Tracker%20directions.pdf"
     ],
-    "notes": "Arizona recognizes NBCC-approved education, including approved online vendors (R4-6-802(D)(1); Board CE tracker). EduCare NBCC Home Study authorization is verified. Rule text re-read December 5, 2026 in Supp. 25-3 and unchanged. R4-6-803(B) requires a signed certificate with program title, sponsor name, address and telephone, presenter, program date and clock hours. Issued EduCare certificates print each element; template v10 carries the current telephone. Enabled December 5, 2026 on Adam's approval for the five general courses; no mandatory-topic credit is claimed.",
+    "notes": "Arizona recognizes NBCC-approved education, including approved online vendors (R4-6-802(D)(1); Board CE tracker). EduCare NBCC Home Study authorization is verified. Rule text re-read December 5, 2026 in Supp. 25-3 and unchanged. R4-6-803(B) requires a signed certificate with program title, sponsor name, address and telephone, presenter, program date and clock hours. Issued EduCare certificates print each element; template v10 carries the current telephone. Enabled December 5, 2026 on Adam's approval for the five general courses; no mandatory-topic credit is claimed. December 21, 2026: Measurement-Based Care in School Mental Health (3 CE hours) added on Adam's approval as general CE; this gate is unchanged and no mandatory-topic credit is claimed.",
     "providerAcceptance": {
       "status": "recognized",
       "reviewedAt": "2026-10-21",
@@ -163,13 +165,14 @@ export const courseEligibility = [
       "nbcc-counseling-systems",
       "nbcc-crisis-assessment-schools",
       "nbcc-telehealth-in-schools",
-      "nbcc-counseling-theories"
+      "nbcc-counseling-theories",
+      "nbcc-measurement-based-care"
     ],
     "sources": [
       "https://apps.azsos.gov/public_services/Title_04/4-06.pdf",
       "https://bbhe.az.gov/sites/default/files/pdfs/CEU%20Tracker%20directions.pdf"
     ],
-    "notes": "Arizona recognizes NBCC-approved education, including approved online vendors (R4-6-802(D)(1); Board CE tracker). EduCare NBCC Home Study authorization is verified. Rule text re-read December 5, 2026 in Supp. 25-3 and unchanged. R4-6-803(B) requires a signed certificate with program title, sponsor name, address and telephone, presenter, program date and clock hours. Issued EduCare certificates print each element; template v10 carries the current telephone. Enabled December 5, 2026 on Adam's approval for the five general courses; no mandatory-topic credit is claimed.",
+    "notes": "Arizona recognizes NBCC-approved education, including approved online vendors (R4-6-802(D)(1); Board CE tracker). EduCare NBCC Home Study authorization is verified. Rule text re-read December 5, 2026 in Supp. 25-3 and unchanged. R4-6-803(B) requires a signed certificate with program title, sponsor name, address and telephone, presenter, program date and clock hours. Issued EduCare certificates print each element; template v10 carries the current telephone. Enabled December 5, 2026 on Adam's approval for the five general courses; no mandatory-topic credit is claimed. December 21, 2026: Measurement-Based Care in School Mental Health (3 CE hours) added on Adam's approval as general CE; this gate is unchanged and no mandatory-topic credit is claimed.",
     "providerAcceptance": {
       "status": "recognized",
       "reviewedAt": "2026-10-21",
@@ -240,12 +243,13 @@ export const courseEligibility = [
       "nbcc-counseling-systems",
       "nbcc-california-minor-consent",
       "nbcc-crisis-assessment-schools",
-      "nbcc-telehealth-in-schools"
+      "nbcc-telehealth-in-schools",
+      "nbcc-measurement-based-care"
     ],
     "sources": [
       "https://www.bbs.ca.gov/licensees/cont_ed.html"
     ],
-    "notes": "NBCC provider pathway; general renewal CE only. No mandated-category claims.",
+    "notes": "NBCC provider pathway; general renewal CE only. No mandated-category claims. December 21, 2026: Measurement-Based Care in School Mental Health (3 CE hours) added on Adam's approval as general CE; this gate is unchanged and no mandatory-topic credit is claimed.",
     "providerAcceptance": {
       "status": "recognized",
       "reviewedAt": "2026-10-20",
@@ -267,12 +271,13 @@ export const courseEligibility = [
       "nbcc-counseling-systems",
       "nbcc-california-minor-consent",
       "nbcc-crisis-assessment-schools",
-      "nbcc-telehealth-in-schools"
+      "nbcc-telehealth-in-schools",
+      "nbcc-measurement-based-care"
     ],
     "sources": [
       "https://www.bbs.ca.gov/licensees/cont_ed.html"
     ],
-    "notes": "NBCC provider pathway; general renewal CE only. No mandated-category claims.",
+    "notes": "NBCC provider pathway; general renewal CE only. No mandated-category claims. December 21, 2026: Measurement-Based Care in School Mental Health (3 CE hours) added on Adam's approval as general CE; this gate is unchanged and no mandatory-topic credit is claimed.",
     "providerAcceptance": {
       "status": "recognized",
       "reviewedAt": "2026-10-20",
@@ -294,12 +299,13 @@ export const courseEligibility = [
       "nbcc-counseling-systems",
       "nbcc-california-minor-consent",
       "nbcc-crisis-assessment-schools",
-      "nbcc-telehealth-in-schools"
+      "nbcc-telehealth-in-schools",
+      "nbcc-measurement-based-care"
     ],
     "sources": [
       "https://www.bbs.ca.gov/licensees/cont_ed.html"
     ],
-    "notes": "NBCC provider pathway; general renewal CE only. No mandated-category claims.",
+    "notes": "NBCC provider pathway; general renewal CE only. No mandated-category claims. December 21, 2026: Measurement-Based Care in School Mental Health (3 CE hours) added on Adam's approval as general CE; this gate is unchanged and no mandatory-topic credit is claimed.",
     "providerAcceptance": {
       "status": "recognized",
       "reviewedAt": "2026-10-20",
@@ -368,12 +374,13 @@ export const courseEligibility = [
       "nbcc-counseling-theories",
       "nbcc-counseling-systems",
       "nbcc-crisis-assessment-schools",
-      "nbcc-telehealth-in-schools"
+      "nbcc-telehealth-in-schools",
+      "nbcc-measurement-based-care"
     ],
     "sources": [
       "https://portal.ct.gov/dph/practitioner-licensing--investigations/professional-counselor/continuing-education"
     ],
-    "notes": "NBCC qualifying education pathway; home study includes Internet-based educational programs. Course must relate to safe and competent professional counseling. General CE only; California examples are not Connecticut law.",
+    "notes": "NBCC qualifying education pathway; home study includes Internet-based educational programs. Course must relate to safe and competent professional counseling. General CE only; California examples are not Connecticut law. December 21, 2026: Measurement-Based Care in School Mental Health (3 CE hours) added on Adam's approval as general CE; this gate is unchanged and no mandatory-topic credit is claimed.",
     "providerAcceptance": {
       "status": "recognized",
       "reviewedAt": "2026-10-20",
@@ -1579,12 +1586,13 @@ export const courseEligibility = [
       "nbcc-counseling-theories",
       "nbcc-counseling-systems",
       "nbcc-crisis-assessment-schools",
-      "nbcc-telehealth-in-schools"
+      "nbcc-telehealth-in-schools",
+      "nbcc-measurement-based-care"
     ],
     "sources": [
       "https://www.rld.nm.gov/boards-and-commissions/individual-boards-and-commissions/counseling-and-therapy-practice/instructors-training-requirements-and-continuing-education/"
     ],
-    "notes": "Board guidance accepts NBCC-approved CE and permits unrestricted delivery methods. General CE only, within professional scope; California examples do not establish New Mexico law. No required ethics or other mandatory-category credit is asserted.",
+    "notes": "Board guidance accepts NBCC-approved CE and permits unrestricted delivery methods. General CE only, within professional scope; California examples do not establish New Mexico law. No required ethics or other mandatory-category credit is asserted. December 21, 2026: Measurement-Based Care in School Mental Health (3 CE hours) added on Adam's approval as general CE; this gate is unchanged and no mandatory-topic credit is claimed.",
     "providerAcceptance": {
       "status": "recognized",
       "reviewedAt": "2026-10-20",
@@ -1605,12 +1613,13 @@ export const courseEligibility = [
       "nbcc-counseling-theories",
       "nbcc-counseling-systems",
       "nbcc-crisis-assessment-schools",
-      "nbcc-telehealth-in-schools"
+      "nbcc-telehealth-in-schools",
+      "nbcc-measurement-based-care"
     ],
     "sources": [
       "https://www.rld.nm.gov/boards-and-commissions/individual-boards-and-commissions/counseling-and-therapy-practice/instructors-training-requirements-and-continuing-education/"
     ],
-    "notes": "Board guidance accepts NBCC-approved CE and permits unrestricted delivery methods. General CE only, within professional scope; California examples do not establish New Mexico law. No required ethics or other mandatory-category credit is asserted.",
+    "notes": "Board guidance accepts NBCC-approved CE and permits unrestricted delivery methods. General CE only, within professional scope; California examples do not establish New Mexico law. No required ethics or other mandatory-category credit is asserted. December 21, 2026: Measurement-Based Care in School Mental Health (3 CE hours) added on Adam's approval as general CE; this gate is unchanged and no mandatory-topic credit is claimed.",
     "providerAcceptance": {
       "status": "recognized",
       "reviewedAt": "2026-10-20",
@@ -1805,13 +1814,14 @@ export const courseEligibility = [
       "nbcc-counseling-theories",
       "nbcc-counseling-systems",
       "nbcc-crisis-assessment-schools",
-      "nbcc-telehealth-in-schools"
+      "nbcc-telehealth-in-schools",
+      "nbcc-measurement-based-care"
     ],
     "sources": [
       "https://codes.ohio.gov/ohio-administrative-code/rule-4757-9-05",
       "https://codes.ohio.gov/ohio-administrative-code/rule-4757-9-04"
     ],
-    "notes": "NBCC-approved providers accepted when content is relevant to the licensed profession; distance learning may supply all renewal hours. General CE only. California legal examples do not substitute for Ohio law.",
+    "notes": "NBCC-approved providers accepted when content is relevant to the licensed profession; distance learning may supply all renewal hours. General CE only. California legal examples do not substitute for Ohio law. December 21, 2026: Measurement-Based Care in School Mental Health (3 CE hours) added on Adam's approval as general CE; this gate is unchanged and no mandatory-topic credit is claimed.",
     "providerAcceptance": {
       "status": "recognized",
       "reviewedAt": "2026-10-20",
@@ -1833,13 +1843,14 @@ export const courseEligibility = [
       "nbcc-counseling-theories",
       "nbcc-counseling-systems",
       "nbcc-crisis-assessment-schools",
-      "nbcc-telehealth-in-schools"
+      "nbcc-telehealth-in-schools",
+      "nbcc-measurement-based-care"
     ],
     "sources": [
       "https://codes.ohio.gov/ohio-administrative-code/rule-4757-9-05",
       "https://codes.ohio.gov/ohio-administrative-code/rule-4757-9-04"
     ],
-    "notes": "NBCC-approved providers accepted when content is relevant to the licensed profession; distance learning may supply all renewal hours. General CE only. California legal examples do not substitute for Ohio law.",
+    "notes": "NBCC-approved providers accepted when content is relevant to the licensed profession; distance learning may supply all renewal hours. General CE only. California legal examples do not substitute for Ohio law. December 21, 2026: Measurement-Based Care in School Mental Health (3 CE hours) added on Adam's approval as general CE; this gate is unchanged and no mandatory-topic credit is claimed.",
     "providerAcceptance": {
       "status": "recognized",
       "reviewedAt": "2026-10-20",
@@ -1861,13 +1872,14 @@ export const courseEligibility = [
       "nbcc-counseling-theories",
       "nbcc-counseling-systems",
       "nbcc-crisis-assessment-schools",
-      "nbcc-telehealth-in-schools"
+      "nbcc-telehealth-in-schools",
+      "nbcc-measurement-based-care"
     ],
     "sources": [
       "https://codes.ohio.gov/ohio-administrative-code/rule-4757-9-05",
       "https://codes.ohio.gov/ohio-administrative-code/rule-4757-9-04"
     ],
-    "notes": "NBCC-approved providers accepted when content is relevant to the licensed profession; distance learning may supply all renewal hours. General CE only. California legal examples do not substitute for Ohio law.",
+    "notes": "NBCC-approved providers accepted when content is relevant to the licensed profession; distance learning may supply all renewal hours. General CE only. California legal examples do not substitute for Ohio law. December 21, 2026: Measurement-Based Care in School Mental Health (3 CE hours) added on Adam's approval as general CE; this gate is unchanged and no mandatory-topic credit is claimed.",
     "providerAcceptance": {
       "status": "recognized",
       "reviewedAt": "2026-10-20",
@@ -2246,14 +2258,15 @@ export const courseEligibility = [
       "nbcc-counseling-systems",
       "nbcc-crisis-assessment-schools",
       "nbcc-telehealth-in-schools",
-      "nbcc-counseling-theories"
+      "nbcc-counseling-theories",
+      "nbcc-measurement-based-care"
     ],
     "sources": [
       "https://bhec.texas.gov/wp-content/uploads/2026/03/LPC-Rulebook-2026-March.pdf",
       "https://bhec.texas.gov/tbhec/continuing-education-ce-faqs/",
       "https://bhec.texas.gov/tbhec/continuingeducation/"
     ],
-    "notes": "General renewal CE only through Texas's remaining-half any-provider route: at most 12 hours from EduCare combined with all other providers outside the listed-provider half. This is a provider allocation, not an online-course cap. Complete the course and retain the provider-issued certificate with learner name, topic, completion date and hours; report it in CE Broker. No required-topic credit is established.",
+    "notes": "General renewal CE only through Texas's remaining-half any-provider route: at most 12 hours from EduCare combined with all other providers outside the listed-provider half. This is a provider allocation, not an online-course cap. Complete the course and retain the provider-issued certificate with learner name, topic, completion date and hours; report it in CE Broker. No required-topic credit is established. December 21, 2026: Measurement-Based Care in School Mental Health (3 CE hours) added on Adam's approval as general CE; this gate is unchanged and no mandatory-topic credit is claimed.",
     "providerAcceptance": {
       "status": "recognized",
       "reviewedAt": "2026-10-21",
@@ -2276,14 +2289,15 @@ export const courseEligibility = [
       "nbcc-counseling-systems",
       "nbcc-crisis-assessment-schools",
       "nbcc-telehealth-in-schools",
-      "nbcc-counseling-theories"
+      "nbcc-counseling-theories",
+      "nbcc-measurement-based-care"
     ],
     "sources": [
       "https://bhec.texas.gov/wp-content/uploads/2026/03/MFT-Rulebook-2026-March.pdf",
       "https://bhec.texas.gov/tbhec/continuing-education-ce-faqs/",
       "https://bhec.texas.gov/tbhec/continuingeducation/"
     ],
-    "notes": "General renewal CE only through Texas's remaining-half any-provider route: at most 15 hours from EduCare combined with all other providers outside the listed-provider half. This is a provider allocation, not an online-course cap. Complete the course and retain the provider-issued certificate with learner name, topic, completion date and hours; report it in CE Broker. No required-topic credit is established.",
+    "notes": "General renewal CE only through Texas's remaining-half any-provider route: at most 15 hours from EduCare combined with all other providers outside the listed-provider half. This is a provider allocation, not an online-course cap. Complete the course and retain the provider-issued certificate with learner name, topic, completion date and hours; report it in CE Broker. No required-topic credit is established. December 21, 2026: Measurement-Based Care in School Mental Health (3 CE hours) added on Adam's approval as general CE; this gate is unchanged and no mandatory-topic credit is claimed.",
     "providerAcceptance": {
       "status": "recognized",
       "reviewedAt": "2026-10-21",
@@ -2306,14 +2320,15 @@ export const courseEligibility = [
       "nbcc-counseling-systems",
       "nbcc-crisis-assessment-schools",
       "nbcc-telehealth-in-schools",
-      "nbcc-counseling-theories"
+      "nbcc-counseling-theories",
+      "nbcc-measurement-based-care"
     ],
     "sources": [
       "https://bhec.texas.gov/wp-content/uploads/2026/04/SW-Rulebook-2026-March.pdf",
       "https://bhec.texas.gov/tbhec/continuing-education-ce-faqs/",
       "https://bhec.texas.gov/tbhec/continuingeducation/"
     ],
-    "notes": "General renewal CE only through Texas's remaining-half any-provider route: at most 15 hours from EduCare combined with all other providers outside the listed-provider half. This is a provider allocation, not an online-course cap. Complete the course and retain the provider-issued certificate with learner name, topic, completion date and hours; report it in CE Broker. No required-topic credit is established.",
+    "notes": "General renewal CE only through Texas's remaining-half any-provider route: at most 15 hours from EduCare combined with all other providers outside the listed-provider half. This is a provider allocation, not an online-course cap. Complete the course and retain the provider-issued certificate with learner name, topic, completion date and hours; report it in CE Broker. No required-topic credit is established. December 21, 2026: Measurement-Based Care in School Mental Health (3 CE hours) added on Adam's approval as general CE; this gate is unchanged and no mandatory-topic credit is claimed.",
     "providerAcceptance": {
       "status": "recognized",
       "reviewedAt": "2026-10-21",
@@ -2432,12 +2447,13 @@ export const courseEligibility = [
       "nbcc-counseling-theories",
       "nbcc-counseling-systems",
       "nbcc-crisis-assessment-schools",
-      "nbcc-telehealth-in-schools"
+      "nbcc-telehealth-in-schools",
+      "nbcc-measurement-based-care"
     ],
     "sources": [
       "https://www.dhp.virginia.gov/Boards/Counseling/PractitionerResources/ContinuedCompetency/LPC/"
     ],
-    "notes": "NBCC-approved providers and relevant home study accepted at full hour value. Retain source material, summary and signed home-study completion affidavit as required by Virginia. General CE only; no Virginia law/ethics claim.",
+    "notes": "NBCC-approved providers and relevant home study accepted at full hour value. Retain source material, summary and signed home-study completion affidavit as required by Virginia. General CE only; no Virginia law/ethics claim. December 21, 2026: Measurement-Based Care in School Mental Health (3 CE hours) added on Adam's approval as general CE; this gate is unchanged and no mandatory-topic credit is claimed.",
     "providerAcceptance": {
       "status": "recognized",
       "reviewedAt": "2026-10-20",
@@ -2458,12 +2474,13 @@ export const courseEligibility = [
       "nbcc-counseling-theories",
       "nbcc-counseling-systems",
       "nbcc-crisis-assessment-schools",
-      "nbcc-telehealth-in-schools"
+      "nbcc-telehealth-in-schools",
+      "nbcc-measurement-based-care"
     ],
     "sources": [
       "https://www.dhp.virginia.gov/Boards/Counseling/PractitionerResources/ContinuedCompetency/LMFT/"
     ],
-    "notes": "NBCC-approved providers and relevant home study accepted at full hour value. Retain source material, summary and signed home-study completion affidavit as required by Virginia. General CE only; no Virginia law/ethics claim.",
+    "notes": "NBCC-approved providers and relevant home study accepted at full hour value. Retain source material, summary and signed home-study completion affidavit as required by Virginia. General CE only; no Virginia law/ethics claim. December 21, 2026: Measurement-Based Care in School Mental Health (3 CE hours) added on Adam's approval as general CE; this gate is unchanged and no mandatory-topic credit is claimed.",
     "providerAcceptance": {
       "status": "recognized",
       "reviewedAt": "2026-10-20",
@@ -2502,12 +2519,13 @@ export const courseEligibility = [
       "nbcc-counseling-theories",
       "nbcc-counseling-systems",
       "nbcc-crisis-assessment-schools",
-      "nbcc-telehealth-in-schools"
+      "nbcc-telehealth-in-schools",
+      "nbcc-measurement-based-care"
     ],
     "sources": [
       "https://app.leg.wa.gov/wac/default.aspx?cite=246-809-610"
     ],
-    "notes": "General CE relevant to the profession; distance courses require tests of comprehension. NBCC provider approval supplies the national-organization pathway. California examples do not establish Washington legal requirements. No mandated-category credit asserted.",
+    "notes": "General CE relevant to the profession; distance courses require tests of comprehension. NBCC provider approval supplies the national-organization pathway. California examples do not establish Washington legal requirements. No mandated-category credit asserted. December 21, 2026: Measurement-Based Care in School Mental Health (3 CE hours) added on Adam's approval as general CE; this gate is unchanged and no mandatory-topic credit is claimed.",
     "providerAcceptance": {
       "status": "recognized",
       "reviewedAt": "2026-10-20",
@@ -2528,12 +2546,13 @@ export const courseEligibility = [
       "nbcc-counseling-theories",
       "nbcc-counseling-systems",
       "nbcc-crisis-assessment-schools",
-      "nbcc-telehealth-in-schools"
+      "nbcc-telehealth-in-schools",
+      "nbcc-measurement-based-care"
     ],
     "sources": [
       "https://app.leg.wa.gov/wac/default.aspx?cite=246-809-610"
     ],
-    "notes": "General CE relevant to the profession; distance courses require tests of comprehension. NBCC provider approval supplies the national-organization pathway. California examples do not establish Washington legal requirements. No mandated-category credit asserted.",
+    "notes": "General CE relevant to the profession; distance courses require tests of comprehension. NBCC provider approval supplies the national-organization pathway. California examples do not establish Washington legal requirements. No mandated-category credit asserted. December 21, 2026: Measurement-Based Care in School Mental Health (3 CE hours) added on Adam's approval as general CE; this gate is unchanged and no mandatory-topic credit is claimed.",
     "providerAcceptance": {
       "status": "recognized",
       "reviewedAt": "2026-10-20",
@@ -2554,12 +2573,13 @@ export const courseEligibility = [
       "nbcc-counseling-theories",
       "nbcc-counseling-systems",
       "nbcc-crisis-assessment-schools",
-      "nbcc-telehealth-in-schools"
+      "nbcc-telehealth-in-schools",
+      "nbcc-measurement-based-care"
     ],
     "sources": [
       "https://app.leg.wa.gov/wac/default.aspx?cite=246-809-610"
     ],
-    "notes": "General CE relevant to the profession; distance courses require tests of comprehension. NBCC provider approval supplies the national-organization pathway. California examples do not establish Washington legal requirements. No mandated-category credit asserted.",
+    "notes": "General CE relevant to the profession; distance courses require tests of comprehension. NBCC provider approval supplies the national-organization pathway. California examples do not establish Washington legal requirements. No mandated-category credit asserted. December 21, 2026: Measurement-Based Care in School Mental Health (3 CE hours) added on Adam's approval as general CE; this gate is unchanged and no mandatory-topic credit is claimed.",
     "providerAcceptance": {
       "status": "recognized",
       "reviewedAt": "2026-10-20",
