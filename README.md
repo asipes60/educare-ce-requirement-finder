@@ -284,3 +284,19 @@ to keep each certificate for 24 months after renewal.
 
 Enabled on Adam's approval. Release scripts and the integration template now use
 `20261205-2` (`20261205-2-public`).
+
+## Catalog update: Measurement-Based Care added (December 21, 2026)
+
+Measurement-Based Care in School Mental Health: From Assessment to Treatment Outcomes
+(3 CE hours, published December 21) is recommended in all 20 verified state/profession
+combinations as general renewal CE only (`matchType: general`, `categoryCredit: null`).
+California shows seven courses; the other 17 verified combinations show six. No state
+gate, learner condition or provider pathway changed, and no mandatory-topic credit is
+claimed. No Growth Hub change: its `Course Match IDs` field is empty and unused by
+matching. Release scripts use `20261221-1`. Evidence and carried-forward course items
+are in `docs/research/catalog-update-20261221.md`.
+
+The same update adds the two courses published December 12 that matching had missed:
+Navigating IEPs and 504s as a School-Based Clinician (4 CE hours) and School Avoidance
+and Chronic Absenteeism (3 CE hours), on the same general-CE terms. California then
+shows nine courses and the other 17 verified combinations show eight.

@@ -51,7 +51,8 @@ test("the browser matching catalog contains only verified pairs and published co
   assert.ok(educareCourses.every(course => course.status === "available" && course.approvalStatus === "approved"));
   assert.doesNotMatch(JSON.stringify({ courseEligibility, educareCourses }), internalFields);
   assert.deepEqual(educareCourses.map(course => course.id), ["nbcc-hipaa-ferpa-school-based", "nbcc-counseling-systems",
-    "nbcc-california-minor-consent", "nbcc-crisis-assessment-schools", "nbcc-telehealth-in-schools", "nbcc-counseling-theories"]);
+    "nbcc-california-minor-consent", "nbcc-crisis-assessment-schools", "nbcc-telehealth-in-schools", "nbcc-counseling-theories",
+    "nbcc-measurement-based-care", "nbcc-iep-504-school-based", "nbcc-school-avoidance"]);
   assert.ok(educareCourses.every(course => course.matchType === "general" && course.categoryCredit === null));
 });
 
@@ -67,10 +68,10 @@ test("no course section or internal approval explanation appears for unmatched s
 
 test("verified course cards retain learner restrictions without audit commentary", async () => {
   const render = await startApp();
-  assert.equal((render("CA", "lpc-lpcc-lmhc").match(/class="course-card"/g) || []).length, 6);
+  assert.equal((render("CA", "lpc-lpcc-lmhc").match(/class="course-card"/g) || []).length, 9);
   for (const license of ["lpc-lpcc-lmhc", "lmft", "lcsw-lisw"]) {
     const html = render("AZ", license);
-    assert.equal((html.match(/class="course-card"/g) || []).length, 5, "AZ:" + license);
+    assert.equal((html.match(/class="course-card"/g) || []).length, 8, "AZ:" + license);
     assert.match(html, /24 months after renewal/);
     assert.doesNotMatch(html, /Minor Consent|certificate lacks|pending|provider pathway/i);
   }
